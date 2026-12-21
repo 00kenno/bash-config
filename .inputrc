@@ -1,0 +1,19 @@
+# Tab連打で候補を順番に選択する
+TAB: menu-complete
+# Shift+Tabで逆順に選択する
+"\e[Z": menu-complete-backward
+
+# 最初のTabで共通部分まで補完し、候補一覧を表示（2回目以降で順番に選択）
+# set show-all-if-ambiguous on
+# set menu-complete-display-prefix on
+
+# 大文字・小文字を区別せずに補完する
+set completion-ignore-case on
+
+# 候補一覧にファイル種別の色を付ける
+set colored-stats on
+
+# 日本語ファイル名が8進数(\343\201...)に化けずそのまま表示されるようにする
+set input-meta on
+set output-meta on
+set convert-meta off
